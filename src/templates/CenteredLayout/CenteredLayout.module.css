@@ -1,0 +1,7 @@
+.layout {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  min-height: 100%;
+  padding: var(--space-8) var(--space-5);
+}

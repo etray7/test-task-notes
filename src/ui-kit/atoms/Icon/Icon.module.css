@@ -1,0 +1,9 @@
+.icon {
+  display: block;
+  flex: none;
+}
+
+.icon [data-part='lid'] {
+  transform-origin: 19px 7px;
+  transition: transform var(--duration-base) var(--ease-out);
+}

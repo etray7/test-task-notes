@@ -1,0 +1,23 @@
+body {
+  min-width: var(--board-min-width);
+  min-height: var(--board-min-height);
+  font-family: var(--font-sans);
+  font-size: var(--text-md);
+  line-height: 1.45;
+  color: var(--ink);
+  background-color: var(--desk);
+}
+
+body.is-dragging {
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+body.is-dragging * {
+  cursor: inherit !important;
+}
+
+::selection {
+  background-color: var(--accent-soft);
+  color: var(--ink-strong);
+}

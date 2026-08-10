@@ -1,0 +1,22 @@
+.textArea {
+  display: block;
+  width: 100%;
+  height: 100%;
+  resize: none;
+  overflow: auto;
+  font-family: var(--font-note);
+  font-size: var(--text-md);
+  line-height: 1.4;
+  color: var(--ink-strong);
+  background: none;
+  outline: none;
+}
+
+.textArea::placeholder {
+  color: rgb(20 23 29 / 35%);
+}
+
+.textArea:read-only {
+  cursor: inherit;
+  pointer-events: none;
+}

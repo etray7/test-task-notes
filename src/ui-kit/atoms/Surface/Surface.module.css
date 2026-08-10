@@ -1,0 +1,34 @@
+.surface {
+  border-radius: var(--radius-lg);
+  background-color: var(--surface-raised);
+}
+
+.surface[data-elevation='flat'] {
+  background-color: transparent;
+}
+
+.surface[data-elevation='raised'] {
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-1);
+}
+
+.surface[data-elevation='floating'] {
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-2);
+}
+
+.surface[data-padding='0'] {
+  padding: 0;
+}
+.surface[data-padding='2'] {
+  padding: var(--space-2);
+}
+.surface[data-padding='3'] {
+  padding: var(--space-3);
+}
+.surface[data-padding='4'] {
+  padding: var(--space-4);
+}
+.surface[data-padding='5'] {
+  padding: var(--space-5);
+}

@@ -1,0 +1,8 @@
+.emptyState {
+  display: grid;
+  place-items: center;
+  padding: var(--space-8);
+  text-align: center;
+  pointer-events: none;
+  user-select: none;
+}

@@ -1,0 +1,36 @@
+.iconButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: var(--radius-sm);
+  color: var(--ink-muted);
+  transition:
+    background-color var(--duration-fast) var(--ease-out),
+    color var(--duration-fast) var(--ease-out);
+}
+
+.iconButton[data-tone='neutral']:hover:not(:disabled) {
+  background-color: var(--surface-sunken);
+  color: var(--ink-strong);
+}
+
+.iconButton[data-tone='danger']:hover:not(:disabled) {
+  background-color: var(--danger-soft);
+  color: var(--danger-strong);
+}
+
+.iconButton[data-tone='onNote'] {
+  color: rgb(20 23 29 / 45%);
+}
+
+.iconButton[data-tone='onNote']:hover:not(:disabled) {
+  background-color: rgb(20 23 29 / 10%);
+  color: var(--ink-strong);
+}
+
+.iconButton:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}

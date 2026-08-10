@@ -1,0 +1,12 @@
+.state {
+  position: absolute;
+  inset: var(--space-4);
+  z-index: var(--layer-chrome);
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+}
+
+.state > * {
+  pointer-events: auto;
+}
